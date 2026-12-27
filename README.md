@@ -12,6 +12,10 @@
 
 ---
 
+[![Watch two sample answers to a system design question earn different scores](docs/offerforge-preview.gif)](https://lovjyotsingh.github.io/assets/offerforge-preview.mp4)
+
+**[Watch the 30-second animated walkthrough](https://lovjyotsingh.github.io/assets/offerforge-preview.mp4)** · [Compare answers](https://lovjyotsingh.github.io/#offerforge-demo)
+
 ## What it does
 
 Pick a role and a level, and OfferForge runs a full interview loop split into the same sections a real panel uses. An SDE round, for example, is two DSA problems, then two system design questions, then OOP, CS fundamentals, and a behavioral question.
